@@ -50,6 +50,14 @@ Open **Advanced tools → Recovery**, pick the backup from before the change, an
 
 That's normal for now. The RPCS3 Wiki blocks automatic requests, so Wiki notes don't update yet. The other sources still work.
 
+## Play Game says RPCS3 is already running
+
+Close RPCS3 and press it again. R3Config never starts a second RPCS3, and it changes nothing while one is open. If a window is stuck, end `rpcs3.exe` in Task Manager.
+
+## Play Game is grey
+
+Pick a game first, and make sure `rpcs3.exe` is chosen in the main window. The button belongs to the selected game, so nothing selected means nothing to start.
+
 ## Still stuck?
 
 1. Open **Advanced tools → Diagnostics** and click **Copy log**.

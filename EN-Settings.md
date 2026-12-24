@@ -10,6 +10,15 @@ A quick look at each tab and what it's for.
 - **AR / EN**: switch the language.
 - The switch next to it: light or dark mode.
 
+## The game's card
+
+The card for the game you picked, above the tabs.
+
+- **Play Game** starts the selected game directly, without the RPCS3 window, with your changes applied.
+- After you apply settings, patches or cheats, R3Config also asks whether to start the game now.
+- RPCS3 has to be closed first. If it is open you get *"RPCS3 is already running. Close it before launching a game from R3Config."*
+- Enabled patches and cheats take effect when the game loads, and R3Config keeps its own changes locked until RPCS3 is closed again.
+
 ## Game settings
 
 The settings recommended for your game. Tick what you want, then click **Apply settings**.
