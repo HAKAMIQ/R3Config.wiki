@@ -8,7 +8,7 @@
 
 ## 1. نزّل البرنامج
 
-ادخل على [آخر إصدار](https://github.com/HAKAMIQ/R3Config/releases/latest) ونزّل ملف ZIP، مثل `R3Config-0.1.1-win-x64-portable.zip`.
+ادخل على [آخر إصدار](https://github.com/HAKAMIQ/R3Config/releases/latest) ونزّل ملف ZIP، مثل `R3Config-1.0.0-win-x64-portable.zip`.
 
 ## 2. تأكد من الملف (يُفضّل)
 
@@ -17,7 +17,7 @@
 </div>
 
 ```powershell
-Get-FileHash .\R3Config-0.1.1-win-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\R3Config-1.0.0-win-x64-portable.zip -Algorithm SHA256
 ```
 
 <div dir="rtl">

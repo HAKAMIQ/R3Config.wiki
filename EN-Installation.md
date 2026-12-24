@@ -6,14 +6,14 @@
 
 ## 1. Download
 
-Go to the [latest release](https://github.com/HAKAMIQ/R3Config/releases/latest) and download the ZIP, for example `R3Config-0.1.1-win-x64-portable.zip`.
+Go to the [latest release](https://github.com/HAKAMIQ/R3Config/releases/latest) and download the ZIP, for example `R3Config-1.0.0-win-x64-portable.zip`.
 
 ## 2. Check the file (recommended)
 
 The release page also shows a SHA-256 code for the ZIP. Open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash .\R3Config-0.1.1-win-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\R3Config-1.0.0-win-x64-portable.zip -Algorithm SHA256
 ```
 
 If the result matches the code on the release page, you're good. If it doesn't, delete the file and download it again.

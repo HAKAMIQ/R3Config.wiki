@@ -40,7 +40,8 @@ Open **Patches**, tick the patch you want, then click **Enable** and confirm.
 
 ## Step 5: Play, then come back
 
-1. Start the game from RPCS3. If you turned on patches, use **Boot Game**, not a Save State.
+1. Click **Play Game** on the game's card. It starts the selected game directly, without the RPCS3 window, with your changes applied. After you apply settings, patches or cheats, R3Config also offers to start the game right away.
+   You can still start it from RPCS3 yourself instead. If you turned on patches, use **Boot Game** there, not a Save State.
 2. When you're done, close RPCS3.
 3. Back in R3Config, click **Analyze RPCS3 data** again.
 
